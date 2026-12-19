@@ -3,4 +3,4 @@ Description=Pie-game 投稿內容同步
 
 [Service]
 Type=oneshot
-ExecStart=/bin/bash %h/Container/Pie-game/scripts/sync_content.sh
+ExecStart=/bin/bash /home/pieye/service/Public/services/pie-game/scripts/sync_content.sh
