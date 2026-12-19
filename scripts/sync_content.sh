@@ -11,7 +11,8 @@
 set -euo pipefail
 
 CONTENT_ROOT="${CONTENT_ROOT:-$HOME/pie-game-content}"
-VALIDATOR="${VALIDATOR:-/home/pieye/Container/Pie-game/tools/validate_games.py}"
+SCRIPT_PATH="$(realpath -- "${BASH_SOURCE[0]}")"
+VALIDATOR="${VALIDATOR:-$(dirname -- "$SCRIPT_PATH")/../tools/validate_games.py}"
 KEEP_RELEASES="${KEEP_RELEASES:-5}"
 
 while [[ $# -gt 0 ]]; do
